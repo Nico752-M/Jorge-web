@@ -10516,5 +10516,35 @@
   #menu-view #menu-category-options .cr-category-meta{font-size:.56rem !important;}
 }
 </style>
+<style>
+/* Banda superior recogible: Noche Oscura */
+body .topnav::before,
+body #site-view .topnav::before,
+body #menu-view > .topnav::before{
+  background:#0B1B2B !important;
+  border-bottom-color:rgba(255,255,255,.12) !important;
+}
+/* Rayas del menú en blanco cuando la banda está extendida */
+body .topnav .nav-mobile-toggle span,
+body .topnav .nav-mobile-toggle::before,
+body .topnav .nav-mobile-toggle::after,
+body #site-view .topnav .nav-mobile-toggle span,
+body #site-view .topnav .nav-mobile-toggle::before,
+body #site-view .topnav .nav-mobile-toggle::after,
+body #menu-view > .topnav .nav-mobile-toggle span,
+body #menu-view > .topnav .nav-mobile-toggle::before,
+body #menu-view > .topnav .nav-mobile-toggle::after{
+  background:#FFFFFF !important;
+}
+/* Rayas en azul cuando la banda se recoge */
+body #site-view .topnav.cr-header-scrolled .nav-mobile-toggle span,
+body #site-view .topnav.cr-header-scrolled .nav-mobile-toggle::before,
+body #site-view .topnav.cr-header-scrolled .nav-mobile-toggle::after,
+body #menu-view > .topnav.cr-header-scrolled .nav-mobile-toggle span,
+body #menu-view > .topnav.cr-header-scrolled .nav-mobile-toggle::before,
+body #menu-view > .topnav.cr-header-scrolled .nav-mobile-toggle::after{
+  background:#0B1B2B !important;
+}
+</style>
 </body>
 </html>
